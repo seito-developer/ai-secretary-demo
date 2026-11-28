@@ -13,7 +13,7 @@
 制作の相談はSlackの #blog-writing チャネル。請求・契約は経理担当（keiri@example.com）。
 
 ## 記事の公開日はいつ決まる？
-マージした週の金曜日に公開する。日付は `docs/editorial-calendar.md` に書く。
+マージした翌週の金曜日に公開する。日付は `docs/editorial-calendar.md` に書く。
 
 ## 取材や写真撮影はできる？
 講師への取材はオンラインで可。日程は編集担当に2週間前までに相談する。
