@@ -8,6 +8,3 @@
 
 ## 連絡先は？
 制作の相談はSlackの #blog-writing チャネル。請求・契約は経理担当（keiri@example.com）。
-
-## 記事に使う画像のサイズは？
-横1200px・縦630px。形式はJPGかPNG。
